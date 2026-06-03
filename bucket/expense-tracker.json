@@ -8,10 +8,7 @@
   "installer": {
     "script": "Start-Process -Wait -FilePath \"$dir\\Expense.Tracker.Setup.1.0.0.exe\" -ArgumentList '/S'"
   },
-  "shortcuts": [
-    ["C:\\Users\\$env:USERNAME\\AppData\\Local\\Programs\\expense-tracker\\Expense Tracker.exe", "Expense Tracker"]
-  ],
-  "checkver": {
+"checkver": {
     "github": "https://github.com/raphael-tlm/desktopApp"
   },
   "autoupdate": {
